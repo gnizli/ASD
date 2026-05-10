@@ -1,0 +1,6 @@
+@ASD_HostAddress = http://localhost:5047
+
+GET {{ASD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
